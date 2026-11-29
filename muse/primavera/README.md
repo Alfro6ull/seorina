@@ -1,0 +1,4 @@
+# Seorina, Elsewhere
+Local Muse prototype. A full-screen original collage puts two existing archive photos of Seorina over a public-domain Thomas Cole landscape. The silhouettes are manually clipped with CSS. Pointer and scroll drive the separate layers, nothing is image-generated. The linked editorial chapters show the original photos. Reduced-motion users get a static opening and all navigation. No additional third-party JavaScript or asset requests.
+
+Sources: [The Oxbow, public-domain reproduction](https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_(The_Connecticut_River_near_Northampton_1836).jpg), archive photo entries linked on the page, Bodoni under the [SIL Open Font License](../fonts/bodoni-OFL.txt). Reference: opening composition and scroll-to-editorial direction in [Monet.AI's Shopify recreation](https://xhslink.cn/o/2c4wQUuNyoZ). No code or assets from Shopify or Monet.AI.

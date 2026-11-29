@@ -8,10 +8,13 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const hover = matchMedia('(hover: hover)');
 const demos = {
   particles: { tech:'PARTICLE FIELD', title:'记忆粒子试玩', action:'拨动粒子' },
-  depth: { tech:'COLOR PARALLAX', title:'色场纵深试玩', action:'切换视角' }
+  depth: { tech:'COLOR PARALLAX', title:'色场纵深试玩', action:'切换视角' },
+  primavera: { tech:'PORTRAIT COLLAGE', title:'仁雅拼贴试玩', action:'打开拼贴 ↗' }
 };
 let w=0,h=0,mode='particles',frame=0,selected=false,onScreen=true,burst=-10000,snapshot=0;
 const point={ x:.5,y:.5,targetX:.5,targetY:.5 };
+const spring = new Image();
+spring.addEventListener('load',queue);
 let seed=18371;
 function random() { seed=(Math.imul(seed,1664525)+1013904223)>>>0; return seed/2**32; }
 const letters=[...stage.querySelectorAll('h1 span')];
@@ -34,10 +37,11 @@ function select(link) {
   }
   mode=link.dataset.demo;
   stage.dataset.demo=mode;
+  if(mode==='primavera'&&!spring.getAttribute('src'))spring.src='../assets/photos/files/ig-DgIAKgNo70_-8.jpg';
   tabs.forEach(l=>l.toggleAttribute('data-active',l===link));
   stage.setAttribute('aria-label',demos[mode].title);
   action.textContent=demos[mode].action;
-  text('lab-number',link.dataset.number+' / 02');text('lab-tech',demos[mode].tech);
+  text('lab-number',link.dataset.number+' / '+String(tabs.length).padStart(2,'0'));text('lab-tech',demos[mode].tech);
   point.targetX=point.targetY=.5;
   queue();
 }
@@ -97,13 +101,23 @@ function depth(t) {
     ctx.fillStyle=g;ctx.fill();ctx.strokeStyle=palette[i];ctx.lineWidth=.9;ctx.stroke();
   }
 }
+function primavera(t) {
+  if(!spring.naturalWidth)return;
+  const small=w<710, width=w*(small?.37:.24), height=width*spring.naturalHeight/spring.naturalWidth;
+  const ox=w*(small?.55:.713)-width/2, oy=h*(small?.40:.49)-height/2;
+  const dx=(point.x-.5)*18,dy=(point.y-.5)*12;
+  ctx.save();ctx.translate(ox,oy);ctx.fillStyle='#5e321a';ctx.fillRect(-5,-5,width+10,height+10);
+  ctx.beginPath();ctx.rect(0,0,width,height);ctx.clip();
+  ctx.drawImage(spring,-11+dx,-8+dy,width+22,height+16);ctx.restore();
+  ctx.strokeStyle='#f7d299';ctx.lineWidth=1;ctx.strokeRect(1+ox,1+oy,width-2,height-2);
+}
 function loop(t) {
   frame=0;
   if (!onScreen || document.hidden || !w || !h) return;
   const k=reduce.matches?1:.12;
   point.x+=(point.targetX-point.x)*k;point.y+=(point.targetY-point.y)*k;
   ctx.clearRect(0,0,w,h);
-  (mode==='particles'?particles:depth)(reduce.matches ? 0 : t);
+  ({particles,depth,primavera}[mode])(reduce.matches ? 0 : t);
   letters.forEach((letter,i)=>{
     letter.style.transform=reduce.matches?'':`translateY(${Math.sin(i*.8+t*.0018)*2+(point.y-.5)*(i+1)*6}px) rotate(${(point.x-.5)*(i-1.5)*4}deg)`;
   });
@@ -111,6 +125,7 @@ function loop(t) {
 }
 function queue(){if(ctx&&!frame&&onScreen&&!document.hidden)frame=requestAnimationFrame(loop);}
 function interact() {
+  if(mode==='primavera'){location.href=tabs.find(link=>link.dataset.demo===mode).href;return;}
   if(mode==='particles'){burst=performance.now();snapshot=(snapshot+1)%3;}
   else {point.targetX=point.targetX>.58?.2:.8;snapshot=(snapshot+1)%3;}
   queue();
@@ -121,7 +136,7 @@ if(ctx){
     link.addEventListener('focus',()=>select(link));
     link.addEventListener('keydown',e=>{
       if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){
-        e.preventDefault();tabs.find(a=>a!==link)?.focus();
+        e.preventDefault();const delta=['ArrowLeft','ArrowUp'].includes(e.key)?-1:1;tabs[(tabs.indexOf(link)+delta+tabs.length)%tabs.length]?.focus();
       }
     });
   });
@@ -133,7 +148,7 @@ if(ctx){
   canvas.addEventListener('pointerleave',()=>{point.targetX=point.targetY=.5;});
   canvas.addEventListener('click',interact);
   action.addEventListener('click',interact);
-  switcher.addEventListener('click',()=>select(tabs.find(link=>link.dataset.demo!==mode)));
+  switcher.addEventListener('click',()=>select(tabs[(tabs.findIndex(link=>link.dataset.demo===mode)+1)%tabs.length]));
   switcher.hidden=false;
   action.hidden=false;
   reduce.addEventListener('change',queue);

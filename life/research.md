@@ -1,6 +1,6 @@
 # 薛仁雅生平与作品考据
 
-**资料核对日 2026-11-28**。主时间线收录 **156 条记录**，其中 4 条仍有具体信息待核，另有 1 条官方预定播出。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **403 个按网址去重的来源入口**。
+**资料核对日 2026-11-29**。主时间线收录 **158 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **406 个按网址去重的来源入口**。
 
 薛仁雅是韩国演员。华文资料常将她的本名写作房藝隣。按经纪公司和同期报道，以 **2015-06-13《制作人》第 10 集**作为正式电视剧出道的分界。她在此之前有练习生、校内表演及早期画报、MV 线索。 [Cine21 人物档案](<https://cine21.com/db/person/info/?person_id=102260>) · [经纪公司英文档案](<https://goldmedalist.com/en/artistView/seorina>) · [KBS 第10集](<https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2015-0165&program_id=PS-2015053907-01-000&sname=vod&source=episode&stype=vod>) · [2015年同期报道](<https://www.yeongnam.com/web/view.php?key=20150615.990011105473118>)
 
@@ -227,6 +227,7 @@
 | 2026-10-19 至 2026-11-24 | 剧集 · 播出<br>《我的有罪之人》 &#124; 《伪装恋爱》 | tvN，12 集，饰姜在熙。10 月 19 日首播，11 月 24 日播最终回。CJ ENM 的销售目录列 10 月 18 日至 11 月 16 日，采用 tvN 首播宣传及韩联社对 11 月 24 日终映的确认。 | [tvN 作品页与最终回](<https://tvn.cjenm.com/ko/Love-in-Disguise/>) · [tvN 分集档案](<https://tvn.cjenm.com/ko/Love-in-Disguise/episodes/>) · [tvN 10月19日首播预告](<https://www.youtube.com/watch?v=S_GQmGiD93E>) · [韩联社终映报道](<https://www.yna.co.kr/view/AKR20261125032600005>) · [CJ ENM 日期差异](<https://front.cjenm.com/ko/featured-contents/%EB%82%98%EC%9D%98-%EC%9C%A0%EC%A3%84%EC%9D%B8%EA%B0%84/>) · [Prime Video 英文](<https://www.primevideo.com/detail/0INEYNSINLQC82ZUIFLK7VNV09>) · [Prime Video 繁中](<https://www.primevideo.com/-/zh_TW/detail/0INEYNSINLQC82ZUIFLK7VNV09?tr=us>) · [Prime Video 日文](<https://www.primevideo.com/-/ja/detail/0INEYNSINLQC82ZUIFLK7VNV09>) · [Prime Video 西班牙语](<https://www.primevideo.com/-/es/detail/0INEYNSINLQC82ZUIFLK7VNV09?tr=ai>) · [Prime Video 葡语](<https://www.primevideo.com/-/pt/detail/0INEYNSINLQC82ZUIFLK7VNV09>) |
 | 2026-10-20 | 访谈 · 发行／公开<br>《Salon Drip》 | 与任时完作客 TEO 网综第 160 集，谈《我的有罪之人》的角色准备和拍摄，回忆两人在《紧急迫降》时期初次见面。 | [TEO 第 160 集正片](<https://www.youtube.com/watch?v=_AnYLMb5ps0>) · [正片公开日与出演报道](<https://www.news1.kr/entertain/broadcast-tv/6326403>) · [两人首次见面回顾](<https://www.news1.kr/entertain/broadcast-tv/6326402>) |
 | 2026-10-24 | 网综 · 发行／公开<br>《姜亨旭的犬客秀》第 35 集 <small>（官方中文名待核）</small> | 与爱犬 Julie作客姜亨旭的 Bodeum TV。 | [频道第35集正片](<https://www.youtube.com/watch?v=KLiNzvkN-nI>) |
+| 2026-10-26 | 商务 · 品牌官宣<br>Jeep 韩国品牌大使官宣 | Jeep 韩国于 10 月 26 日宣布薛仁雅担任品牌大使，计划在随后一年开展品牌合作。 | [Jeep 韩国任命公告](<https://www.media.stellantis.com/kr-ko/jeep/press/%EC%A7%80%ED%94%84-%EB%B0%B0%EC%9A%B0-%EC%84%A4%EC%9D%B8%EC%95%84-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%95%B0%EB%B0%B0%EC%84%9C%EB%8D%94-%EC%84%A0%EC%A0%95>) |
 | 2026-10-28 | 访谈 · 发行／公开<br>tvN《我的有罪之人》 &#124; 《伪装恋爱》 剧组访谈 | 与任时完、金正贤、妍雨参加 tvN 访谈。记录节目公开日。 | [tvN 访谈正片](<https://www.youtube.com/watch?v=xEra_iiQPnk>) |
 | 2026-10-28、2026-11-02 | 网综 · 发行／公开<br>Prime Video Singapore 节目宣传 | 薛仁雅与任时完参加配音和速写挑战，分别于 10 月 28 日、11 月 2 日由 Prime Video Singapore 公开。 | [新加坡 Prime 官方配音挑战](<https://www.youtube.com/watch?v=qbXw2-9hGJc>) · [新加坡 Prime 官方速写挑战](<https://www.youtube.com/watch?v=miiyP2-IGmg>) |
 | 2026-10-29 | 访谈 · 发行／公开<br>India Today《我的有罪之人》 &#124; 《伪装恋爱》 专访 | 与任时完接受印度媒体访问，薛仁雅谈动作戏的目标。 | [India Today 原版访问](<https://www.youtube.com/watch?v=URCJ8TnWAvY>) |
@@ -242,7 +243,8 @@
 | 日期 | 类别与活动 | 已知资料 | 可追溯来源 |
 |---|---|---|---|
 | 2026-11-26 | 综艺 · 播出<br>《钢铁少女团 3》首播 <small>（官方中文名待核）</small> | 2026 年 11 月 26 日，tvN 首播第 1 集（官方首播时段 20:40，韩国时间），TVING 的第 1 集也标注为同日。薛仁雅担任队长，与琴世禄、韩智贤、妍雨一起挑战短道速滑接力。CJ ENM 部分作品目录另列 11 月 25 日，此处以 tvN 和 TVING 为准。 | [tvN 节目官网](<https://tvn.cjenm.com/ko/irongirls3/>) · [CJ ENM 日期差异](<https://ocn-front.cjenm.com/ko/featured-contents/%EB%AC%B4%EC%87%A0%EC%86%8C%EB%85%80%EB%8B%A83/>) · [11月25日采访问答](<https://www.tenasia.co.kr/article/2026112460824>) · [TVING 第 1 集播出记录](<https://www.tving.com/more/special/SP0240>) |
-| 2026-11-28〔已预告〕 | 综艺 · 播出<br>《惊人的星期六》第 444 集预告 | tvN 第 444 集预告列薛仁雅、琴世禄、韩智贤、妍雨作客，定于 11 月 28 日 19:30（韩国时间）播出。 | [tvN 官方预告](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [集数与嘉宾对照](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 第 444 集预告目录](<https://tvn.cjenm.com/ko/amazingsaturday/video/?7778=removeCacheYn%3DN%26ccsClipTpCd%3DALL%26pageNum%3D1%26searchClipTypeCd%3DMC010220>) |
+| 2026-11-27 | 画报 · 发行／公开<br>《Vogue Korea》12 月号《IN HER OWN WAY》 | 《Vogue Korea》于 11 月 27 日上线 12 月号 Jeep 合作画报，共六张照片，摄影为 최민석。 | [Vogue Korea 原文与署名](<https://www.vogue.co.kr/2026/11/27/in-her-own-way/>) |
+| 2026-11-28 | 综艺 · 播出<br>《惊人的星期六》第 444 集 | 薛仁雅与琴世禄、韩智贤、妍雨共同作客该期节目。tvN 已发布当期片段。 | [tvN 官方预告](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [集数与嘉宾对照](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 第 444 集预告目录](<https://tvn.cjenm.com/ko/amazingsaturday/video/?7778=removeCacheYn%3DN%26ccsClipTpCd%3DALL%26pageNum%3D1%26searchClipTypeCd%3DMC010220>) · [tvN 第 444 集节目片段](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
 
 ## 需要分别记的几组日期
 

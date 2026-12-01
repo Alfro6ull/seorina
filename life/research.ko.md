@@ -2,7 +2,7 @@
 
 <!-- Translated from life/research.md at cc4084fb658c2df0c387693bf53fce0e67955ba7; Iron Girls 3 premiere updated on 2026-11-28. Copyright notice translated from f6d34daf687e85ee42b33c02ab9846ee48a24abe. -->
 
-**자료 확인일: 2026-11-29**. 본 연표에는 **158건**을 수록했다. 이 가운데 4건은 세부 정보의 추가 확인이 필요하다. 독립된 확인 대기 항목에는 **발행 호수 또는 출연 여부에 관한 단서 11건**을 남겼다. 여기에는 기존에 소속사 필모그래피의 정확성이 의심된 MV 3건도 포함된다. 연표, 확인 대기 항목, 언어·지역별 색인을 합쳐 **URL 기준으로 중복을 제외한 출처 406개**를 연결했다.
+**자료 확인일: 2026-12-01**. 본 연표에는 **159건**을 수록했다. 이 가운데 4건은 세부 정보의 추가 확인이 필요하다. 독립된 확인 대기 항목에는 **발행 호수 또는 출연 여부에 관한 단서 11건**을 남겼다. 여기에는 기존에 소속사 필모그래피의 정확성이 의심된 MV 3건도 포함된다. 연표, 확인 대기 항목, 언어·지역별 색인을 합쳐 **URL 기준으로 중복을 제외한 출처 407개**를 연결했다.
 
 설인아는 대한민국의 배우다. 중국어 자료에서는 본명을 흔히 房藝隣으로 표기한다. 소속사 자료와 당시 보도를 기준으로 **2015-06-13 방영된 《프로듀사》 10회**를 정식 드라마 데뷔의 기준점으로 삼았다. 그 이전에는 연습생 생활, 교내 공연, 초기 화보와 MV에 관한 기록 및 단서가 있다. [씨네21 인물 정보](<https://cine21.com/db/person/info/?person_id=102260>) · [소속사 영문 프로필](<https://goldmedalist.com/en/artistView/seorina>) · [KBS 10회](<https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2015-0165&program_id=PS-2015053907-01-000&sname=vod&source=episode&stype=vod>) · [2015년 당시 보도](<https://www.yeongnam.com/web/view.php?key=20150615.990011105473118>)
 
@@ -246,9 +246,10 @@
 
 | 날짜 | 분류·활동 | 확인된 내용 | 확인 가능한 출처 |
 |---|---|---|---|
+| 2026-11-25(1라운드 투표 개시) | 소식 · 시상식 후보<br>제14회 서울국제영화대상 — 글로벌 팬스초이스 후보 | 설인아는 여자 인기상 후보에, 임시완과 함께 《나의 유죄인간》으로 베스트 커플상 후보에 올랐다. 2라운드 투표는 12월 1~6일(한국 시간), 시상식은 12월 17일로 예정됐다. 수상이나 참석이 확인된 것은 아니다. | [공식 후보 명단과 투표 일정](<https://sgmafans.com/>) |
 | 2026-11-26 | 예능 · 방송<br>《무쇠소녀단 3》 첫 방송 <small>(공식 중국어 제목 확인 필요)</small> | 2026년 11월 26일 tvN에서 1회가 첫 방송됐다(공식 편성 안내: 한국 시간 20:40). 티빙도 1회 방송일을 같은 날짜로 표기한다. 설인아는 주장으로 금새록, 한지현, 연우와 함께 쇼트트랙 계주에 도전한다. CJ ENM 일부 목록에는 11월 25일로 표기되어 있으나 여기서는 tvN과 티빙을 기준으로 삼았다. | [tvN 공식 프로그램 페이지](<https://tvn.cjenm.com/ko/irongirls3/>) · [CJ ENM의 날짜 차이](<https://ocn-front.cjenm.com/ko/featured-contents/%EB%AC%B4%EC%87%A0%EC%86%8C%EB%85%80%EB%8B%A83/>) · [11월 25일 인터뷰 문답](<https://www.tenasia.co.kr/article/2026112460824>) · [티빙 1회 편성 기록](<https://www.tving.com/more/special/SP0240>) |
 | 2026-11-27 | 화보 · 발매·공개<br>《보그 코리아》 12월호 〈IN HER OWN WAY〉 | 보그 코리아는 11월 27일 12월호 지프 협업 화보를 온라인에 공개했다. 최민석이 촬영한 사진 여섯 장을 수록했다. | [보그 코리아 화보 원문 및 크레디트](<https://www.vogue.co.kr/2026/11/27/in-her-own-way/>) |
-| 2026-11-28 | 예능 · 방송<br>《놀라운 토요일》 444회 | 설인아가 금새록, 한지현, 연우와 함께 출연했다. tvN에서 444회 방송 클립을 공개했다. | [tvN 공식 예고](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [회차·게스트 대조 자료](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 444회 예고 목록](<https://tvn.cjenm.com/ko/amazingsaturday/video/?7778=removeCacheYn%3DN%26ccsClipTpCd%3DALL%26pageNum%3D1%26searchClipTypeCd%3DMC010220>) · [tvN 444회 방송 클립](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
+| 2026-11-28 | 예능 · 방송<br>《놀라운 토요일》 444회 | 설인아는 금새록, 한지현, 연우와 함께 출연했다. tvN은 설인아가 자신이 출연한 《사내맞선》 장면을 다시 보는 9분 34초 분량의 구간 클립을 공개했다. | [tvN 공식 예고](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [회차·게스트 대조 자료](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 444회 구간 클립 목록](<https://tvn.cjenm.com/ko/amazingsaturday/video/>) · [tvN 444회 방송 클립](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
 
 ## 구분해 기록해야 하는 날짜
 

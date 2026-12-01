@@ -1,6 +1,6 @@
 # 薛仁雅生平与作品考据
 
-**资料核对日 2026-11-29**。主时间线收录 **158 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **406 个按网址去重的来源入口**。
+**资料核对日 2026-12-01**。主时间线收录 **159 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **407 个按网址去重的来源入口**。
 
 薛仁雅是韩国演员。华文资料常将她的本名写作房藝隣。按经纪公司和同期报道，以 **2015-06-13《制作人》第 10 集**作为正式电视剧出道的分界。她在此之前有练习生、校内表演及早期画报、MV 线索。 [Cine21 人物档案](<https://cine21.com/db/person/info/?person_id=102260>) · [经纪公司英文档案](<https://goldmedalist.com/en/artistView/seorina>) · [KBS 第10集](<https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2015-0165&program_id=PS-2015053907-01-000&sname=vod&source=episode&stype=vod>) · [2015年同期报道](<https://www.yeongnam.com/web/view.php?key=20150615.990011105473118>)
 
@@ -242,9 +242,10 @@
 
 | 日期 | 类别与活动 | 已知资料 | 可追溯来源 |
 |---|---|---|---|
+| 2026-11-25（首轮投票开启） | 资讯 · 颁奖提名<br>第 14 届首尔国际电影大奖｜粉丝票选入围 | 官方粉丝票选于 11 月 25 日开启。薛仁雅列入女子人气奖候选，并与任时完凭《我的有罪之人》列入最佳情侣奖候选。第二轮投票为 12 月 1 日至 6 日（韩国时间）；颁奖礼定于 12 月 17 日。此条仅记录候选名单和投票开启，不表示获奖或确认出席。 | [主办方候选名单与投票日程](<https://sgmafans.com/>) |
 | 2026-11-26 | 综艺 · 播出<br>《钢铁少女团 3》首播 <small>（官方中文名待核）</small> | 2026 年 11 月 26 日，tvN 首播第 1 集（官方首播时段 20:40，韩国时间），TVING 的第 1 集也标注为同日。薛仁雅担任队长，与琴世禄、韩智贤、妍雨一起挑战短道速滑接力。CJ ENM 部分作品目录另列 11 月 25 日，此处以 tvN 和 TVING 为准。 | [tvN 节目官网](<https://tvn.cjenm.com/ko/irongirls3/>) · [CJ ENM 日期差异](<https://ocn-front.cjenm.com/ko/featured-contents/%EB%AC%B4%EC%87%A0%EC%86%8C%EB%85%80%EB%8B%A83/>) · [11月25日采访问答](<https://www.tenasia.co.kr/article/2026112460824>) · [TVING 第 1 集播出记录](<https://www.tving.com/more/special/SP0240>) |
 | 2026-11-27 | 画报 · 发行／公开<br>《Vogue Korea》12 月号《IN HER OWN WAY》 | 《Vogue Korea》于 11 月 27 日上线 12 月号 Jeep 合作画报，共六张照片，摄影为 최민석。 | [Vogue Korea 原文与署名](<https://www.vogue.co.kr/2026/11/27/in-her-own-way/>) |
-| 2026-11-28 | 综艺 · 播出<br>《惊人的星期六》第 444 集 | 薛仁雅与琴世禄、韩智贤、妍雨共同作客该期节目。tvN 已发布当期片段。 | [tvN 官方预告](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [集数与嘉宾对照](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 第 444 集预告目录](<https://tvn.cjenm.com/ko/amazingsaturday/video/?7778=removeCacheYn%3DN%26ccsClipTpCd%3DALL%26pageNum%3D1%26searchClipTypeCd%3DMC010220>) · [tvN 第 444 集节目片段](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
+| 2026-11-28 | 综艺 · 播出<br>《惊人的星期六》第 444 集 | 薛仁雅与琴世禄、韩智贤、妍雨共同作客该期节目。tvN 公开了她回看自己出演的《社内相亲》片段，时长 9 分 34 秒。 | [tvN 官方预告](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [集数与嘉宾对照](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 节目片段目录（第 444 集）](<https://tvn.cjenm.com/ko/amazingsaturday/video/>) · [tvN 第 444 集节目片段](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
 
 ## 需要分别记的几组日期
 

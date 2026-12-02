@@ -1,6 +1,6 @@
 # 薛仁雅生平与作品考据
 
-**资料核对日 2026-12-01**。主时间线收录 **159 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **407 个按网址去重的来源入口**。
+**资料核对日 2026-12-02**。主时间线收录 **162 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **411 个按网址去重的来源入口**。
 
 薛仁雅是韩国演员。华文资料常将她的本名写作房藝隣。按经纪公司和同期报道，以 **2015-06-13《制作人》第 10 集**作为正式电视剧出道的分界。她在此之前有练习生、校内表演及早期画报、MV 线索。 [Cine21 人物档案](<https://cine21.com/db/person/info/?person_id=102260>) · [经纪公司英文档案](<https://goldmedalist.com/en/artistView/seorina>) · [KBS 第10集](<https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2015-0165&program_id=PS-2015053907-01-000&sname=vod&source=episode&stype=vod>) · [2015年同期报道](<https://www.yeongnam.com/web/view.php?key=20150615.990011105473118>)
 
@@ -234,6 +234,7 @@
 | 2026-11-04 | 访谈 · 发行／公开<br>Unrealscience 访问 | 频道公开薛仁雅的访问，围绕《我的有罪之人》角色与表演。 | [访问正片](<https://www.youtube.com/watch?v=yVhWKAC_g04>) |
 | 2026-11-11 | 网综 · 发行／公开<br>BDNS 网综作客 | 薛仁雅与任时完共同出演课堂主题内容。 | [BDNS 频道正片](<https://www.youtube.com/watch?v=9XjoXpjVBcw>) |
 | 2026-11-11 | 网综 · 发行／公开<br>tvN《有罪与罚》 <small>（官方中文名待核）</small> | tvN DRAMA 官方衍生宣传内容 EP.00，薛仁雅与同剧演员出演。 | [tvN 官方 EP.00](<https://www.youtube.com/watch?v=VFiUuc-HHUY>) |
+| 2026-11-19（决选开启） | 资讯 · 粉丝票选<br>2026 APAN Star Awards｜女演员人气奖进入决选 | 11 月 19 日，IDOLCHAMP 开启女演员人气奖决选，薛仁雅列在候选名单中。该条只记粉丝票选，不记录实时排名，也不代表获奖或确认出席。 | [IDOLCHAMP 女演员人气奖决选](<https://icpolls.com/p/01M7KCNMAKMHE33EC85BY2K1QX>) · [投票开放同期报道](<https://sports.khan.co.kr/article/202611192203003>) |
 | 2026-11-20 | 典礼<br>2026 MAMA Awards 大阪场 | 受邀担任颁奖人。11 月 20 日在大阪现场亮相，主办活动整体横跨 20、21 日。 | [CJ 主办方颁奖人名单](<https://cjnews.cj.net/2026-mama-awards-25%EC%9D%B8%EC%9D%98-%EC%B4%88%ED%98%B8%ED%99%94-%EC%8B%9C%EC%83%81%EC%9E%90-%EB%9D%BC%EC%9D%B8%EC%97%85-%EA%B3%B5%EA%B0%9C-%EC%98%AC-%EC%9E%A5%EB%A5%B4/>) · [11月20日现场报道](<https://www.newsen.com/news_view.php?code=100200&uid=202611201732232510>) · [同期现场照片](<https://www.newsen.com/news_view.php?code=100100&uid=202611202144385510>) · [Mnet Japan](<https://mnetjp.com/mama/2026//>) · [CJ 英文公告](<https://www.cjenm.com/en/news/2026-mama-awards-to-take-place-in-japan---from-november-2021/>) |
 | 2026-11-24 | 访谈 · 终映问答<br>《我的有罪之人》 &#124; 《伪装恋爱》 终映公开访谈 | 她通过经纪方的问答回顾饰演姜在熙、提前练习动作以及拍摄经历。终集于当晚播出。 | [经纪方本人完整问答](<https://sports.khan.co.kr/article/202611240743003/amp>) · [News1 本人问答](<https://www.news1.kr/entertain/broadcast-tv/6364673>) · [韩联社确认终映日期](<https://www.yna.co.kr/view/AKR20261125032600005>) |
 | 2026-11-24 | 访谈 · 发行／公开<br>《钢铁少女团 3》播前问答公开 <small>（官方中文名待核）</small> | 节目播出前公开四位成员的书面问答。薛仁雅谈到短道速滑带来的新挑战及队伍协作。日期为问答公开日。 | [NewsEN 11 月 24 日节目问答](<https://ad.newsen.com/news_view.php?code=100100&uid=202611241000071910>) · [日刊体育刊发的节目问答](<https://isplus.com/article/view/isp202611240120>) |
@@ -246,6 +247,8 @@
 | 2026-11-26 | 综艺 · 播出<br>《钢铁少女团 3》首播 <small>（官方中文名待核）</small> | 2026 年 11 月 26 日，tvN 首播第 1 集（官方首播时段 20:40，韩国时间），TVING 的第 1 集也标注为同日。薛仁雅担任队长，与琴世禄、韩智贤、妍雨一起挑战短道速滑接力。CJ ENM 部分作品目录另列 11 月 25 日，此处以 tvN 和 TVING 为准。 | [tvN 节目官网](<https://tvn.cjenm.com/ko/irongirls3/>) · [CJ ENM 日期差异](<https://ocn-front.cjenm.com/ko/featured-contents/%EB%AC%B4%EC%87%A0%EC%86%8C%EB%85%80%EB%8B%A83/>) · [11月25日采访问答](<https://www.tenasia.co.kr/article/2026112460824>) · [TVING 第 1 集播出记录](<https://www.tving.com/more/special/SP0240>) |
 | 2026-11-27 | 画报 · 发行／公开<br>《Vogue Korea》12 月号《IN HER OWN WAY》 | 《Vogue Korea》于 11 月 27 日上线 12 月号 Jeep 合作画报，共六张照片，摄影为 최민석。 | [Vogue Korea 原文与署名](<https://www.vogue.co.kr/2026/11/27/in-her-own-way/>) |
 | 2026-11-28 | 综艺 · 播出<br>《惊人的星期六》第 444 集 | 薛仁雅与琴世禄、韩智贤、妍雨共同作客该期节目。tvN 公开了她回看自己出演的《社内相亲》片段，时长 9 分 34 秒。 | [tvN 官方预告](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [集数与嘉宾对照](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 节目片段目录（第 444 集）](<https://tvn.cjenm.com/ko/amazingsaturday/video/>) · [tvN 第 444 集节目片段](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
+| 2026-12-01（第二轮开启） | 资讯 · 粉丝票选<br>第 14 届首尔国际电影大奖｜两项粉丝票选晋级第二轮 | STARDOM 公布第二轮名单：薛仁雅进入女子人气奖前八；她与任时完凭《我的有罪之人》也进入最佳情侣奖前八。第二轮至北京时间 12 月 6 日 23:00 截止，每项前四晋级第三轮。此为粉丝票选进展，不代表获奖或确认出席颁奖礼。 | [主办方投票日程](<https://sgmafans.com/>) · [STARDOM 第二轮名单（官方账号帖文镜像）](<https://www.sotwe.com/STARDOM_twt>) |
+| 2026-12-03〔已预告〕 | 综艺 · 已预告<br>《钢铁少女团 3》第 2 集 | tvN 第 2 集预告排定 12 月 3 日 20:40（韩国时间）播出。预告包括队伍训练、弯道与起跑练习，以及 500 米模拟赛。此条记录播出预告，不是线下活动。 | [tvN 第 2 集官方预告](<https://tvn.cjenm.com/ko/irongirls3/episodes/>) |
 
 ## 需要分别记的几组日期
 

@@ -1,6 +1,6 @@
 # 薛仁雅生平与作品考据
 
-**资料核对日 2026-12-02**。主时间线收录 **162 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **411 个按网址去重的来源入口**。
+**资料核对日 2026-12-02**。主时间线收录 **163 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **413 个按网址去重的来源入口**。
 
 薛仁雅是韩国演员。华文资料常将她的本名写作房藝隣。按经纪公司和同期报道，以 **2015-06-13《制作人》第 10 集**作为正式电视剧出道的分界。她在此之前有练习生、校内表演及早期画报、MV 线索。 [Cine21 人物档案](<https://cine21.com/db/person/info/?person_id=102260>) · [经纪公司英文档案](<https://goldmedalist.com/en/artistView/seorina>) · [KBS 第10集](<https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2015-0165&program_id=PS-2015053907-01-000&sname=vod&source=episode&stype=vod>) · [2015年同期报道](<https://www.yeongnam.com/web/view.php?key=20150615.990011105473118>)
 
@@ -248,6 +248,7 @@
 | 2026-11-27 | 画报 · 发行／公开<br>《Vogue Korea》12 月号《IN HER OWN WAY》 | 《Vogue Korea》于 11 月 27 日上线 12 月号 Jeep 合作画报，共六张照片，摄影为 최민석。 | [Vogue Korea 原文与署名](<https://www.vogue.co.kr/2026/11/27/in-her-own-way/>) |
 | 2026-11-28 | 综艺 · 播出<br>《惊人的星期六》第 444 集 | 薛仁雅与琴世禄、韩智贤、妍雨共同作客该期节目。tvN 公开了她回看自己出演的《社内相亲》片段，时长 9 分 34 秒。 | [tvN 官方预告](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [集数与嘉宾对照](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 节目片段目录（第 444 集）](<https://tvn.cjenm.com/ko/amazingsaturday/video/>) · [tvN 第 444 集节目片段](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
 | 2026-12-01（第二轮开启） | 资讯 · 粉丝票选<br>第 14 届首尔国际电影大奖｜两项粉丝票选晋级第二轮 | STARDOM 公布第二轮名单：薛仁雅进入女子人气奖前八；她与任时完凭《我的有罪之人》也进入最佳情侣奖前八。第二轮至北京时间 12 月 6 日 23:00 截止，每项前四晋级第三轮。此为粉丝票选进展，不代表获奖或确认出席颁奖礼。 | [主办方投票日程](<https://sgmafans.com/>) · [STARDOM 第二轮名单（官方账号帖文镜像）](<https://www.sotwe.com/STARDOM_twt>) |
+| 2026-12-01 | 资讯 · 剧集宣传<br>《韓流ぴあ》发布薛仁雅与任时完的剧宣问候 | 日本《韓流ぴあ》发布薛仁雅与任时完为《我的有罪之人》（日题《罪深いあなた》）录制的读者问候及采访花絮。双人访谈收录于 10 月 29 日发行的创刊 20 周年特别刊；12 月 1 日是帖文公开日，不是采访录制日。 | [《韓流ぴあ》官方帖文](<https://x.com/hanryu_pia/status/2127598566755770739>) · [纪念刊电子版目录](<https://store.magastore.jp/product/107076>) |
 | 2026-12-03〔已预告〕 | 综艺 · 已预告<br>《钢铁少女团 3》第 2 集 | tvN 第 2 集预告排定 12 月 3 日 20:40（韩国时间）播出。预告包括队伍训练、弯道与起跑练习，以及 500 米模拟赛。此条记录播出预告，不是线下活动。 | [tvN 第 2 集官方预告](<https://tvn.cjenm.com/ko/irongirls3/episodes/>) |
 
 ## 需要分别记的几组日期

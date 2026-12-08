@@ -1,6 +1,6 @@
 # 薛仁雅生平与作品考据
 
-**资料核对日 2026-12-02**。主时间线收录 **163 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **11 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **413 个按网址去重的来源入口**。
+**资料核对日 2026-12-08**。主时间线收录 **166 条记录**，其中 4 条仍有具体信息待核。独立待考区保留 **10 条刊期或出演线索**（含原有 3 条经纪页片目存疑的 MV）。时间线、待考区与跨地区索引共 **432 个按网址去重的来源入口**。
 
 薛仁雅是韩国演员。华文资料常将她的本名写作房藝隣。按经纪公司和同期报道，以 **2015-06-13《制作人》第 10 集**作为正式电视剧出道的分界。她在此之前有练习生、校内表演及早期画报、MV 线索。 [Cine21 人物档案](<https://cine21.com/db/person/info/?person_id=102260>) · [经纪公司英文档案](<https://goldmedalist.com/en/artistView/seorina>) · [KBS 第10集](<https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&local_station_code=00&program_code=T2015-0165&program_id=PS-2015053907-01-000&sname=vod&source=episode&stype=vod>) · [2015年同期报道](<https://www.yeongnam.com/web/view.php?key=20150615.990011105473118>)
 
@@ -57,8 +57,8 @@
 | 2017-02-24 至 2017-04-15 | 剧集 · 播出<br>《大力女子都奉顺》 &#124; 《大力女都奉顺》 | JTBC，饰赵熙智。所列区间为全剧韩国首播。 | [JTBC 角色页](<https://tv.jtbc.co.kr/cast/PR10010452/23>) · [JTBC 首播预告](<https://tv.jtbc.co.kr/trailer/pr10010452/pm10041302/vo10131085/view>) · [JTBC 剧集与终映](<https://tv.jtbc.co.kr/dobongsoon/>) |
 | 2017-04-13（同期报道所述播出日）〔集数待核〕 | 综艺 · 播出<br>《Get It Beauty Self》 | 2017 年 4 月 20 日《Herald Economy》报道，她出演了当月 13 日播出的 OnStyle《Get It Beauty Self》，分享护肤方法。集号仍待节目原始资料复核。旧目录另列 2016-04-13 与第 38 回，尚不能确定是误植还是另一次出演，暂不另立确定履历。 | [Herald Economy 同期报道（Daum 转载）](<https://v.daum.net/v/n04Nq6F0yk>) · [OSEN 经纪方与品牌方消息（2017-05-12）](<https://www.osen.co.kr/article/G1110643188>) · [韩文出演目录](<https://d.namu.moe/w/%EC%84%A4%EC%9D%B8%EC%95%84>) |
 | 2017-04-25 | 电影 · 发行／公开<br>《闭上双眼》网络发行 <small>（官方中文名待核）</small> | 网络电影，饰女主朴美林。4 月 25 日为 VOD 首次发行。发行报道另有 CGV 版的安排，院线公开节点见后文。 | [KTH 独家发行消息](<https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02030326615899728>) · [发行前预告](<https://www.donga.com/news/Entertainment/article/all/20170417/83907226/2>) · [制作发布会报道](<https://enews.imbc.com/Tpl/View/204276>) · [Cine21 影片资料](<https://cine21.com/movie/info/?movie_id=51107>) |
-| 2017-05 | 资讯 · 电影<br>《闭上双眼》导演剪辑版与院线版 <small>（官方中文名待核）</small> | 制作方在 5 月公布版本安排。导演剪辑版走 IPTV／VOD，《The Movie》版确认 CGV 放映，院线首场日期待补。 | [同期版本公告](<https://ichannela.com/news/detail/amp/000000037978.do>) · [制作方消息报道](<https://www.viva100.com/article/201705183894467>) · [院线版本资料](<https://www.filmmakers.co.kr/movies/en/20176683>) |
 | 2017-05-12（消息公开日） | 商务 · 公开消息<br>SNP 化妆品广告模特消息公开 | OSEN 引用经纪公司与品牌方说明，确认薛仁雅担任 SNP 化妆品广告模特。日期采用消息公开日，未据此推定合同生效或结束时间。 | [OSEN 经纪方与品牌方消息（2017-05-12）](<https://www.osen.co.kr/article/G1110643188>) |
+| 2017-05-19 | 资讯 · 电影<br>《闭上双眼》导演剪辑版与院线版 <small>（官方中文名待核）</small> | 导演剪辑版于 5 月 18 日上线 IPTV／VOD。《The Movie》版于 5 月 19 日 19:00（韩国时间）在弘大 CGV 的 MOLBBANG 网络剧展放映。制作方预告薛仁雅等主创将参加映前问候，未核实本人实际到场。 | [同期版本公告](<https://ichannela.com/news/detail/amp/000000037978.do>) · [制作方消息报道](<https://www.viva100.com/article/201705183894467>) · [院线版本资料](<https://www.filmmakers.co.kr/movies/en/20176683>) · [KTH 院线放映公告](<https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01925366615929248>) |
 | 2017-05-21 至 2019-01-07 | 主持 · 播出<br>《Section TV 演艺通信》 <small>（官方中文名待核）</small> | MBC 固定主持／节目报道员。改版后加入，2019 年 1 月 7 日结束录制并公开离任感言。这段时间是本人任职期。 | [MBC 改版报道](<https://news.imbc.com/news/2017/culture/article/4308295_31211.html>) · [入组选角访谈](<https://www.youtube.com/watch?v=5PvLdNE7K44>) · [离任时间与本人感言](<https://www.tenasia.co.kr/article/2019010811514>) · [MBC 节目档案](<https://m.imbc.com/program/1000787100000100000>) |
 | 2017-05-25 | 综艺 · 播出<br>《Lipstick Prince 2》 | OnStyle 第 9 集嘉宾，体验音乐节妆容。 | [iMBC 嘉宾报道](<https://enews.imbc.com/News/RetrieveNewsInfo/206260>) · [韩文单集编号对照](<https://d.namu.moe/w/%EC%84%A4%EC%9D%B8%EC%95%84>) |
 | 2017-06-14 | MV · 发行／公开<br>John Park《DND》 | 出演正式 MV。SBS 采访引用 John Park 对她和拍摄团队的致谢，可对照官方画面；6 月 14 日发布。 | [1theK 正式 MV](<https://www.youtube.com/watch?v=F6_IK4Tt_PQ>) · [SBS 本人合作说明](<https://ent.sbs.co.kr/amp/article.do?article_id=E10008624843>) · [女主出演报道](<https://www.starnewskorea.com/music/2017/06/11/2017061114464633178>) · [Soompi 英文发行报道](<https://www.soompi.com/article/998113wpp/watch-john-park-captivates-melodious-voice-music-video-dnd>) |
@@ -80,6 +80,7 @@
 | 2018-01-19（品牌公告日） | 商务 · 品牌公告<br>Coreana 化妆品专属模特公告 | Coreana 化妆品在品牌官网宣布薛仁雅成为专属模特。此处采用官网公告日期，公告未说明合同有效期。 | [Coreana 品牌官网公告](<https://www.coreana.com/pr/notice/view/14526>) |
 | 2018-01-20、2018-01-27 | 综艺 · 播出<br>《稍微疯狂也可以》 <small>（官方中文名待核）</small> | SBS 第 12、13 集嘉宾，节目展示她练习巴西柔术与和爱犬相处的片段。 | [SBS 官方报道](<https://news.sbs.co.kr/amp/news.amp?news_id=N1004583293>) · [两集播出日对照](<https://d.namu.moe/w/%EC%84%A4%EC%9D%B8%EC%95%84>) |
 | 2018-02-04、2018-02-18 | 综艺 · 播出<br>《Running Man》济州特辑 | 参与济州岛占地竞赛，SBS 第 388、389 集分两期。可确认一期是 2 月 4 日，另一期是 2 月 18 日。 | [SBS 第388回](<https://programs.sbs.co.kr/enter/runningman/vod/55286/22000261015>) · [SBS 嘉宾片段](<https://programs.sbs.co.kr/programTemplate/amp/clip/pc/22000261249>) · [SBS 第389回](<https://programs.sbs.co.kr/programTemplate/amp/vod/runningman/22000262568>) |
+| 2018-02-14 | 综艺 · 播出<br>《差异课堂》第 49 集 <small>（官方中文名待核）</small> | JTBC 官方节目页确认第 49 集于 2 月 14 日 21:30（韩国时间）播出；官方预告点名薛仁雅与歌手 Tei。旧目录所列 2 月 21 日未获独立验证，不计为另一次出演。 | [JTBC 第 49 集](<https://tv.jtbc.co.kr/replay/pr10010461/pm10041949/ep20009044/view>) · [JTBC 嘉宾预告](<https://tv.jtbc.co.kr/vod/pr10010461/pm10042199/vo10210453/view>) |
 | 2018-03-14 | 活动<br>第 3 届 J Film Festival 宣传大使 | 与吴承勋获选宣传大使，主办活动开幕式另定在 4 月 5 日。 | [同期人选报道](<https://www.osen.co.kr/article/G1110855160>) · [宣任日期对照](<https://d.namu.moe/w/%EC%84%A4%EC%9D%B8%EC%95%84>) |
 | 2018-04-08 | 综艺 · 播出<br>《Sugar Man 2》 | JTBC 第 12 集，出演目录记为当期代班主持。 | [JTBC 节目档案](<https://tv.jtbc.co.kr/sugarman2>) · [身份与日期对照](<https://d.namu.moe/w/%EC%84%A4%EC%9D%B8%EC%95%84>) |
 | 2018-04-22 | 活动<br>韩国职业棒球开球 | 首尔蚕室，斗山熊对 KIA 虎比赛开球。 | [通讯社现场照片](<https://www.newsis.com/view/NISI20180422_0014015027>) · [现场报道](<https://view.asiae.co.kr/article/2018042216232124790>) · [球队活动预告](<https://www.mediapen.com/newsamp/view/348491>) |
@@ -244,12 +245,14 @@
 | 日期 | 类别与活动 | 已知资料 | 可追溯来源 |
 |---|---|---|---|
 | 2026-11-25（首轮投票开启） | 资讯 · 颁奖提名<br>第 14 届首尔国际电影大奖｜粉丝票选入围 | 官方粉丝票选于 11 月 25 日开启。薛仁雅列入女子人气奖候选，并与任时完凭《我的有罪之人》列入最佳情侣奖候选。第二轮投票为 12 月 1 日至 6 日（韩国时间）；颁奖礼定于 12 月 17 日。此条仅记录候选名单和投票开启，不表示获奖或确认出席。 | [主办方候选名单与投票日程](<https://sgmafans.com/>) |
-| 2026-11-26 | 综艺 · 播出<br>《钢铁少女团 3》首播 <small>（官方中文名待核）</small> | 2026 年 11 月 26 日，tvN 首播第 1 集（官方首播时段 20:40，韩国时间），TVING 的第 1 集也标注为同日。薛仁雅担任队长，与琴世禄、韩智贤、妍雨一起挑战短道速滑接力。CJ ENM 部分作品目录另列 11 月 25 日，此处以 tvN 和 TVING 为准。 | [tvN 节目官网](<https://tvn.cjenm.com/ko/irongirls3/>) · [CJ ENM 日期差异](<https://ocn-front.cjenm.com/ko/featured-contents/%EB%AC%B4%EC%87%A0%EC%86%8C%EB%85%80%EB%8B%A83/>) · [11月25日采访问答](<https://www.tenasia.co.kr/article/2026112460824>) · [TVING 第 1 集播出记录](<https://www.tving.com/more/special/SP0240>) |
+| 2026-11-26 | 综艺 · 播出<br>《钢铁少女团 3》首播 <small>（官方中文名待核）</small> | 2026 年 11 月 26 日，tvN 首播第 1 集（官方首播时段 20:40，韩国时间），TVING 的第 1 集也标注为同日。薛仁雅担任队长，与琴世禄、韩智贤、妍雨一起挑战短道速滑接力。CJ ENM 部分作品目录另列 11 月 25 日，此处以 tvN 和 TVING 为准。节目官网的线上冰场是节目宣传。 | [tvN 节目官网](<https://tvn.cjenm.com/ko/irongirls3/>) · [CJ ENM 日期差异](<https://ocn-front.cjenm.com/ko/featured-contents/%EB%AC%B4%EC%87%A0%EC%86%8C%EB%85%80%EB%8B%A83/>) · [11月25日采访问答](<https://www.tenasia.co.kr/article/2026112460824>) · [TVING 第 1 集播出记录](<https://www.tving.com/more/special/SP0240>) · [tvN 节目官方线上冰场](<https://irongirlsrink.com/en/>) |
 | 2026-11-27 | 画报 · 发行／公开<br>《Vogue Korea》12 月号《IN HER OWN WAY》 | 《Vogue Korea》于 11 月 27 日上线 12 月号 Jeep 合作画报，共六张照片，摄影为 최민석。 | [Vogue Korea 原文与署名](<https://www.vogue.co.kr/2026/11/27/in-her-own-way/>) |
 | 2026-11-28 | 综艺 · 播出<br>《惊人的星期六》第 444 集 | 薛仁雅与琴世禄、韩智贤、妍雨共同作客该期节目。tvN 公开了她回看自己出演的《社内相亲》片段，时长 9 分 34 秒。 | [tvN 官方预告](<https://tvn.cjenm.com/ko/amazingsaturday/>) · [集数与嘉宾对照](<https://m.namu.moe/w/%EB%86%80%EB%9D%BC%EC%9A%B4%20%ED%86%A0%EC%9A%94%EC%9D%BC/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D/2026%EB%85%84>) · [tvN 节目片段目录（第 444 集）](<https://tvn.cjenm.com/ko/amazingsaturday/video/>) · [tvN 第 444 集节目片段](<https://www.youtube.com/watch?v=dggMdrYmfYo>) |
-| 2026-12-01（第二轮开启） | 资讯 · 粉丝票选<br>第 14 届首尔国际电影大奖｜两项粉丝票选晋级第二轮 | STARDOM 公布第二轮名单：薛仁雅进入女子人气奖前八；她与任时完凭《我的有罪之人》也进入最佳情侣奖前八。第二轮至北京时间 12 月 6 日 23:00 截止，每项前四晋级第三轮。此为粉丝票选进展，不代表获奖或确认出席颁奖礼。 | [主办方投票日程](<https://sgmafans.com/>) · [STARDOM 第二轮名单（官方账号帖文镜像）](<https://www.sotwe.com/STARDOM_twt>) |
+| 2026-12-01（第二轮开启） | 资讯 · 粉丝票选<br>第 14 届首尔国际电影大奖｜两项粉丝票选进展 | 12 月 1 日，薛仁雅进入女子人气奖前八，并与任时完凭《我的有罪之人》进入最佳情侣奖前八。12 月 7 日，STARDOM 公布两项均晋级四强。决赛投票至 12 月 11 日北京时间 14:00 截止。此为粉丝票选，不代表获奖或确认出席颁奖礼。 | [主办方投票日程](<https://sgmafans.com/>) · [STARDOM 第二轮名单（官方账号帖文镜像）](<https://www.sotwe.com/STARDOM_twt>) · [STARDOM 女子人气奖决赛名单](<https://x.com/STARDOM_twt/status/2129758039620399274>) · [STARDOM 最佳情侣奖决赛名单](<https://x.com/STARDOM_twt/status/2129758542974394570>) |
 | 2026-12-01 | 资讯 · 剧集宣传<br>《韓流ぴあ》发布薛仁雅与任时完的剧宣问候 | 日本《韓流ぴあ》发布薛仁雅与任时完为《我的有罪之人》（日题《罪深いあなた》）录制的读者问候及采访花絮。双人访谈收录于 10 月 29 日发行的创刊 20 周年特别刊；12 月 1 日是帖文公开日，不是采访录制日。 | [《韓流ぴあ》官方帖文](<https://x.com/hanryu_pia/status/2127598566755770739>) · [纪念刊电子版目录](<https://store.magastore.jp/product/107076>) |
-| 2026-12-03〔已预告〕 | 综艺 · 已预告<br>《钢铁少女团 3》第 2 集 | tvN 第 2 集预告排定 12 月 3 日 20:40（韩国时间）播出。预告包括队伍训练、弯道与起跑练习，以及 500 米模拟赛。此条记录播出预告，不是线下活动。 | [tvN 第 2 集官方预告](<https://tvn.cjenm.com/ko/irongirls3/episodes/>) |
+| 2026-12-03 | 综艺 · 播出<br>《钢铁少女团 3》第 2 集 | tvN 第 2 集于 12 月 3 日 20:40（韩国时间）播出，内容包括弯道、起跑训练和 500 米模拟赛。此为节目播出记录，不是线下行程。 | [tvN 第 2 集官方预告](<https://tvn.cjenm.com/ko/irongirls3/episodes/>) · [第 2 集播后报道](<https://www.newsen.com/news_view.php?code=999999&uid=202612040951491910>) |
+| 2026-12-05 | 资讯 · 剧集宣传<br>《韓流plus》1 月号收录《我的有罪之人》专题 | 日本《韓流plus》1 月号于 12 月 5 日发行。出版社目录将薛仁雅、任时完主演的《我的有罪之人》（日题《罪深いあなた》）列入剧集专题。目录未注明新采访或新拍摄；与《韓流ぴあ》的报道是两笔记录。 | [Cosmic 出版社目录](<https://www.cosmicpub.com/books/9800/>) |
+| 2026-12-10〔已预告〕 | 综艺 · 已预告<br>《钢铁少女团 3》第 3 集 | tvN 预告第 3 集于 12 月 10 日 20:40（韩国时间，北京时间 19:40）播出，内容包括节目中的首场短道速滑比赛。此为待播排程，不是比赛录制日或线下行程。 | [tvN 第 3 集官方预告](<https://tvn.cjenm.com/ko/irongirls3/episodes/>) |
 
 ## 需要分别记的几组日期
 
@@ -273,7 +276,6 @@
 | 2016-02（目录线索，刊期待核）〔刊期或出演待考〕 | 画报·品牌<br>《Wedding21》2 月号 | 原目录把 2016 年 2 月号与 5 月号并列。本轮找到的 Wedding21 自有账号文章只能确认 5 月号封面，不能同时证明 2 月号；2 月号仍待原刊署名。 | [韩文画报目录](<https://d.namu.moe/w/%EC%84%A4%EC%9D%B8%EC%95%84>) · [韩文人物条目](<https://ko.wikipedia.org/wiki/설인아>) · [Wedding21 自有账号原文归档](<https://web.archive.org/web/20230530083932/https://www.vingle.net/posts/1579257>) |
 | 2016-03-17（音源发行日，出演待核）〔刊期或出演待考〕 | MV · 发行／公开<br>李成旭《看》 <small>（官方中文名待核）</small> | 音源平台可核发行日期，华文及韩文片目将她列为出演。原版 MV 的明确署名待查。 | [1theK 正式 MV](<https://www.youtube.com/watch?v=1DeIpWlGXWM>) · [Bugs 单曲页](<https://music.bugs.co.kr/album/20025877>) · [MV 原版与归档索引](<https://zh.wikipedia.org/wiki/薛仁雅>) · [韩文 MV 目录](<https://ko.wikipedia.org/wiki/설인아>) |
 | 2017-04-04（目录线索，出演及视频日期待核）〔刊期或出演待考〕 | MV · 发行／公开<br>Say Yes《呼唤》 <small>（官方中文名待核）</small> | 华文资料将早期视频记为 4 月 4 日，其所附 OGAM 视频后来有 2021 年上传记录。Apple Music 与 Genie 均给出 4 月 7 日音源日期。部分韩文目录列 2015 年，出演署名和拍摄日待核。 | [OGAM 视频归档索引](<https://web.archive.org/web/20220601133745/https://www.youtube.com/watch?v=hqvy2-A0XkE>) · [华文视频日期线索](<https://zh.wikipedia.org/wiki/薛仁雅>) · [Apple Music 发行记录](<https://music.apple.com/us/album/%EB%B6%80%EB%A5%B4%EA%B3%A0-%EB%B6%88%EB%9F%AC-single/1567839651>) · [Genie 发行资料](<https://www.genie.co.kr/detail/artistInfo?xxnm=80225065>) · [乐队同期访谈](<https://star.fnnews.com/ampArticle/201704201811161655>) · [韩文旧日期线索](<https://ko.wikipedia.org/wiki/설인아>) |
-| 2018-02-14、2018-02-21（目录线索，出镜待核）〔刊期或出演待考〕 | 综艺 · 播出<br>《差异课堂》 <small>（官方中文名待核）</small> | 节目目录存在 2 月 14 日、21 日的出镜线索，尚缺 JTBC 正片或同期报道确认她对应的集数及参与方式。保留原目录日期供追查，不将这两天同时写作已确认出演。 | [韩文节目目录](<https://d.namu.moe/w/%EC%84%A4%EC%9D%B8%EC%95%84>) |
 
 ## MV 出演待核
 
@@ -326,7 +328,7 @@
 
 ## 图表说明
 
-156 条记录进入时间线，另有 11 条刊期或出演线索列在独立待考区；原条目链接仍可访问。页首可通过横向年份条定位年份；正文上方可按类别筛选，并通过月份下拉菜单定位记录。左侧显示年、月、日，短横线表示公历日期未详。右侧写已知的时间段，并以文字标签标明剧集、综艺、MV、资讯等类别。带「待核」的标签指出具体缺项。点开「资料」可查详情、出处、访问条件和使用说明。中文译名出处和其他语种的检索词集中在语名索引。标有「官方中文名待核」的条目沿用可检索的中文用名。
+166 条记录进入时间线，另有 10 条刊期或出演线索列在独立待考区；原条目链接仍可访问。页首可通过横向年份条定位年份；正文上方可按类别筛选，并通过月份下拉菜单定位记录。左侧显示年、月、日，短横线表示公历日期未详。右侧写已知的时间段，并以文字标签标明剧集、综艺、MV、资讯等类别。带「待核」的标签指出具体缺项。点开「资料」可查详情、出处、访问条件和使用说明。中文译名出处和其他语种的检索词集中在语名索引。标有「官方中文名待核」的条目沿用可检索的中文用名。
 
 已知区间的起止日期写在右侧。《闪亮的西瓜》《钢铁少女团》和《我的有罪之人》的拍摄或训练与播出共用各自的小型甘特条，虚线表示日期含约值或上限。每条短图的轴只比较同一个项目。
 
